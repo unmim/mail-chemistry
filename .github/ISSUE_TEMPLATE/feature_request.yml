@@ -1,0 +1,55 @@
+name: Feature or improvement
+description: Suggest a focused change that keeps Mail-Chemistry simulation-only and local-first.
+title: "[Feature]: "
+labels:
+  - enhancement
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion.
+
+        This is a public GitHub issue. Do not include credentials, API keys, real recipient
+        addresses, message content, provider payloads, or security vulnerability details. To report
+        a suspected security problem, follow the responsible disclosure process in `SECURITY.md`
+        instead of opening a public issue.
+
+        Mail-Chemistry stays simulation-only. Features that add real email sending, provider API
+        calls, accounts, analytics or telemetry, billing, or a paid dependency are out of scope and
+        will be declined or deferred to an explicit owner decision.
+  - type: checkboxes
+    id: public-content
+    attributes:
+      label: Public content check
+      description: Feature requests are posted publicly on GitHub.
+      options:
+        - label: I have not included credentials, personal data, real message content, or security vulnerability details.
+          required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Scope check
+      options:
+        - label: This request keeps the playground simulation-only and adds no account, backend, analytics, telemetry, billing, or paid dependency.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the learning or engineering need, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What you would change, and why it is the smallest change that solves the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered (optional)
+    validations:
+      required: false

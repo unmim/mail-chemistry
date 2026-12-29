@@ -1,0 +1,47 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "plugins": ["@stryker-mutator/vitest-runner"],
+  "testRunner": "vitest",
+  "vitest": {
+    "configFile": "vitest.config.ts"
+  },
+  "coverageAnalysis": "perTest",
+  "timeoutMS": 15000,
+  "ignoreStatic": true,
+  "testFiles": [
+    "tests/unit/simulation/delivery-state.test.ts",
+    "tests/unit/simulation/retry.test.ts",
+    "tests/unit/simulation/random.test.ts",
+    "tests/unit/simulation/policy-validation.test.ts",
+    "tests/unit/simulation/challenge.test.ts"
+  ],
+  "mutate": [
+    "src/lib/simulation/delivery-state.ts",
+    "src/lib/simulation/retry.ts",
+    "src/lib/simulation/random.ts",
+    "src/lib/simulation/policy-validation.ts",
+    "src/lib/simulation/challenge-outcome.ts"
+  ],
+  "ignorePatterns": [
+    ".next",
+    ".vinext",
+    ".wrangler",
+    "coverage",
+    "dist",
+    "docs/accessibility",
+    "reports",
+    "TODO.md",
+    "PROMPT.md",
+    "OPEN_SOURCE_AUDIT.md",
+    "OPERATIONS.md",
+    "PRE_RELEASE_AUDIT.md"
+  ],
+  "reporters": ["clear-text", "progress", "html", "json"],
+  "htmlReporter": {
+    "fileName": "reports/mutation/mutation.html"
+  },
+  "jsonReporter": {
+    "fileName": "reports/mutation/mutation.json"
+  },
+  "cleanTempDir": "always"
+}

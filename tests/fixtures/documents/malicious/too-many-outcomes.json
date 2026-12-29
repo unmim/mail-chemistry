@@ -1,0 +1,517 @@
+{
+  "format": "mail-chemistry.scenario",
+  "formatVersion": "1.0.0",
+  "scenario": {
+    "id": "too-many-outcomes",
+    "name": "Too many outcomes fixture",
+    "description": "A scenario document that exceeds the outcome collection bound.",
+    "version": "1.0.0",
+    "outcomes": [
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance."
+      }
+    ]
+  }
+}

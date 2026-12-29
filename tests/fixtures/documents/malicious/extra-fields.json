@@ -1,0 +1,20 @@
+{
+  "format": "mail-chemistry.scenario",
+  "formatVersion": "1.0.0",
+  "scenario": {
+    "id": "extra-fields",
+    "name": "Extra fields fixture",
+    "description": "A valid scenario document carrying placeholder values in fields it must not accept.",
+    "version": "1.0.0",
+    "apiKey": "placeholder-not-a-credential",
+    "recipient": "placeholder-recipient",
+    "messageBody": "placeholder-message-body",
+    "outcomes": [
+      {
+        "outcome": "delivered",
+        "failureCategory": "none",
+        "message": "Simulated delivery confirmed."
+      }
+    ]
+  }
+}

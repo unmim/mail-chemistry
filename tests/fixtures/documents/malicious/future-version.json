@@ -1,0 +1,17 @@
+{
+  "format": "mail-chemistry.scenario",
+  "formatVersion": "2.0.0",
+  "scenario": {
+    "id": "future-version",
+    "name": "Future version fixture",
+    "description": "A scenario document written for a future format version.",
+    "version": "1.0.0",
+    "outcomes": [
+      {
+        "outcome": "delivered",
+        "failureCategory": "none",
+        "message": "Simulated delivery confirmed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a reproducible defect in the simulator, the interface, scenario files, or the documentation.
+title: "[Bug]: "
+labels:
+  - bug
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem.
+
+        This is a public GitHub issue. Do not include credentials, API keys, real recipient
+        addresses, message content, provider payloads, or security vulnerability details, and do not
+        paste browser storage contents. To report a suspected security problem, follow the
+        responsible disclosure process in `SECURITY.md` instead of opening a public issue.
+  - type: checkboxes
+    id: public-content
+    attributes:
+      label: Public content check
+      description: Bug reports are posted publicly on GitHub.
+      options:
+        - label: I have not included credentials, personal data, real message content, browser storage contents, or security vulnerability details.
+          required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the playground?
+      options:
+        - Simulator / Free Lab
+        - Incident Room challenge
+        - Scenario files or kept runs
+        - Understand layer, diagrams, or references
+        - Educator guide or documentation
+        - Build, CI, or tooling
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps a maintainer can follow with the simulator only. Use simulated example text.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include any error message the interface showed.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Browser and context (optional)
+      description: Browser, operating system, and whether the advanced controls were enabled. Do not include device identifiers.
+    validations:
+      required: false

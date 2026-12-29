@@ -1,0 +1,36 @@
+{
+  "format": "mail-chemistry.scenario",
+  "formatVersion": "1.0.0",
+  "scenario": {
+    "id": "canonical-fixture",
+    "name": "Canonical fixture scenario",
+    "description": "A deterministic scenario used to pin the canonical scenario and result document formats.",
+    "version": "1.0.0",
+    "outcomes": [
+      {
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "message": "Simulated network failure before acceptance.",
+        "weight": 1,
+        "alternatives": [
+          {
+            "outcome": "timeout",
+            "failureCategory": "timeout",
+            "message": "Simulated timeout before acceptance.",
+            "weight": 2
+          }
+        ]
+      },
+      {
+        "outcome": "delivered",
+        "failureCategory": "none",
+        "message": "Simulated delivery confirmed by the fallback provider."
+      },
+      {
+        "outcome": "rejected",
+        "failureCategory": "provider-error",
+        "message": "Simulated provider error before acceptance."
+      }
+    ]
+  }
+}

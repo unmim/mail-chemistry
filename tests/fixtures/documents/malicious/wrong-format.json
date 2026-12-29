@@ -1,0 +1,17 @@
+{
+  "format": "mail-chemistry.result",
+  "formatVersion": "1.0.0",
+  "scenario": {
+    "id": "wrong-format",
+    "name": "Wrong format fixture",
+    "description": "A scenario payload inside a result document envelope.",
+    "version": "1.0.0",
+    "outcomes": [
+      {
+        "outcome": "delivered",
+        "failureCategory": "none",
+        "message": "Simulated delivery confirmed."
+      }
+    ]
+  }
+}

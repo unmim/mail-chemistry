@@ -1,0 +1,18 @@
+{
+  "format": "mail-chemistry.scenario",
+  "formatVersion": "9.0.0",
+  "formatVersion": "1.0.0",
+  "scenario": {
+    "id": "duplicate-key",
+    "name": "Duplicate key fixture",
+    "description": "A scenario document that repeats the formatVersion key.",
+    "version": "1.0.0",
+    "outcomes": [
+      {
+        "outcome": "delivered",
+        "failureCategory": "none",
+        "message": "Simulated delivery confirmed."
+      }
+    ]
+  }
+}

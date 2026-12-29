@@ -1,0 +1,176 @@
+{
+  "format": "mail-chemistry.result",
+  "formatVersion": "1.0.0",
+  "result": {
+    "status": "simulated-ambiguous",
+    "scenarioId": "canonical-fixture",
+    "scenarioVersion": "1.0.0",
+    "engineVersion": "1.0.0",
+    "policy": "failover-after-definitive-failure",
+    "retryPolicy": {
+      "maxRetries": 1,
+      "backoffMs": 100,
+      "jitterMs": 25,
+      "retryAmbiguousWithIdempotency": false
+    },
+    "circuitPolicy": {
+      "enabled": true,
+      "failureThreshold": 2,
+      "recoveryTimeoutMs": 500,
+      "successThreshold": 1
+    },
+    "circuits": [
+      {
+        "providerId": "northstar",
+        "providerName": "Northstar Mail",
+        "state": "closed",
+        "consecutiveFailures": 0,
+        "consecutiveSuccesses": 0
+      },
+      {
+        "providerId": "beacon",
+        "providerName": "Beacon Send",
+        "state": "closed",
+        "consecutiveFailures": 0,
+        "consecutiveSuccesses": 0
+      },
+      {
+        "providerId": "cobalt",
+        "providerName": "Cobalt Relay",
+        "state": "closed",
+        "consecutiveFailures": 0,
+        "consecutiveSuccesses": 0
+      }
+    ],
+    "seed": 7,
+    "attempts": [
+      {
+        "attemptNumber": 1,
+        "providerAttemptNumber": 1,
+        "providerId": "northstar",
+        "providerName": "Northstar Mail",
+        "priority": 1,
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "deliveryState": "rejected-before-acceptance",
+        "message": "Simulated network failure before acceptance.",
+        "decision": "retry",
+        "decisionReason": "The simulated message was definitively rejected before acceptance, so asking Northstar Mail again is safe. The engine waits 101 ms before the next attempt.",
+        "latencyMs": null,
+        "retryDelayMs": null,
+        "idempotencyProtected": false,
+        "circuitState": "closed"
+      },
+      {
+        "attemptNumber": 2,
+        "providerAttemptNumber": 2,
+        "providerId": "northstar",
+        "providerName": "Northstar Mail",
+        "priority": 1,
+        "outcome": "timeout",
+        "failureCategory": "timeout",
+        "deliveryState": "unknown",
+        "message": "Simulated timeout before acceptance.",
+        "decision": "stop",
+        "decisionReason": "Stopped because simulated acceptance is unknown; another attempt could duplicate delivery, and the selected retry policy does not allow an idempotency-protected retry.",
+        "latencyMs": null,
+        "retryDelayMs": 101,
+        "idempotencyProtected": false,
+        "circuitState": "closed"
+      }
+    ],
+    "events": [
+      {
+        "type": "simulation-started",
+        "sequence": 1,
+        "seed": 7,
+        "engineVersion": "1.0.0",
+        "scenarioId": "canonical-fixture",
+        "scenarioVersion": "1.0.0",
+        "policy": "failover-after-definitive-failure",
+        "eligibleProviderCount": 3
+      },
+      {
+        "type": "attempt-started",
+        "sequence": 2,
+        "attemptNumber": 1,
+        "providerAttemptNumber": 1,
+        "providerId": "northstar",
+        "providerName": "Northstar Mail",
+        "priority": 1,
+        "circuitState": "closed"
+      },
+      {
+        "type": "attempt-completed",
+        "sequence": 3,
+        "attemptNumber": 1,
+        "providerId": "northstar",
+        "outcome": "rejected",
+        "failureCategory": "network",
+        "deliveryState": "rejected-before-acceptance",
+        "outcomeSource": "seeded",
+        "randomDraw": 0.011704753153026104,
+        "latencyMs": null
+      },
+      {
+        "type": "failover-decision",
+        "sequence": 4,
+        "attemptNumber": 1,
+        "providerId": "northstar",
+        "decision": "retry",
+        "reason": "The simulated message was definitively rejected before acceptance, so asking Northstar Mail again is safe. The engine waits 101 ms before the next attempt."
+      },
+      {
+        "type": "provider-retry-scheduled",
+        "sequence": 5,
+        "attemptNumber": 1,
+        "providerId": "northstar",
+        "providerName": "Northstar Mail",
+        "providerAttemptNumber": 1,
+        "delayMs": 101,
+        "idempotencyProtected": false,
+        "reason": "The simulated message was definitively rejected before acceptance, so asking Northstar Mail again is safe. The engine waits 101 ms before the next attempt."
+      },
+      {
+        "type": "attempt-started",
+        "sequence": 6,
+        "attemptNumber": 2,
+        "providerAttemptNumber": 2,
+        "providerId": "northstar",
+        "providerName": "Northstar Mail",
+        "priority": 1,
+        "circuitState": "closed"
+      },
+      {
+        "type": "attempt-completed",
+        "sequence": 7,
+        "attemptNumber": 2,
+        "providerId": "northstar",
+        "outcome": "timeout",
+        "failureCategory": "timeout",
+        "deliveryState": "unknown",
+        "outcomeSource": "seeded",
+        "randomDraw": 0.97690763277933,
+        "latencyMs": null
+      },
+      {
+        "type": "failover-decision",
+        "sequence": 8,
+        "attemptNumber": 2,
+        "providerId": "northstar",
+        "decision": "stop",
+        "reason": "Stopped because simulated acceptance is unknown; another attempt could duplicate delivery, and the selected retry policy does not allow an idempotency-protected retry."
+      },
+      {
+        "type": "simulation-completed",
+        "sequence": 9,
+        "status": "simulated-ambiguous",
+        "finalProviderId": "northstar",
+        "reason": "The simulated provider left acceptance unknown. The engine stopped to avoid a duplicate delivery."
+      }
+    ],
+    "totalLatencyMs": 0,
+    "finalProviderId": "northstar",
+    "reason": "The simulated provider left acceptance unknown. The engine stopped to avoid a duplicate delivery."
+  }
+}
